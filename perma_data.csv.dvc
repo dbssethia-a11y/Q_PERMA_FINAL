@@ -1,0 +1,5 @@
+outs:
+- md5: 2f8ebfa636aeab984ace4467a12d7605
+  size: 16515
+  hash: md5
+  path: perma_data.csv
